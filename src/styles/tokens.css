@@ -1,0 +1,142 @@
+/* Design Tokens — Dual Theme Architecture
+ * Dark Mode: Skyfall (assets/d4dcad0fc01d4da38b90b610b96a7bff)
+ * Light Mode: Creative Studio (assets/5838ecc40a26464b8310e08847165d8f)
+ */
+
+:root,
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --bg-canvas: #090a0f;
+  --bg-canvas-lowest: #0d0e14;
+  --bg-surface: #121319;
+  --bg-surface-low: #1a1b22;
+  --bg-surface-high: #242632;
+  --bg-surface-elevated: rgba(18, 19, 25, 0.84);
+  --bg-card: linear-gradient(180deg, rgba(30, 31, 38, 0.72) 0%, rgba(16, 17, 23, 0.9) 100%);
+  --bg-card-hover: linear-gradient(180deg, rgba(38, 39, 49, 0.8) 0%, rgba(20, 21, 29, 0.94) 100%);
+  --bg-contrast: linear-gradient(135deg, rgba(24, 24, 34, 0.92) 0%, rgba(14, 15, 22, 0.96) 100%);
+  --ink-contrast: #f8fafc;
+  --ink-contrast-muted: #cbc3d7;
+
+  --ink-primary: #f1eff7;
+  --ink-secondary: #cbc3d7;
+  --ink-muted: #9b93aa;
+
+  --border-subtle: rgba(255, 255, 255, 0.08);
+  --border-card: rgba(255, 255, 255, 0.09);
+  --border-strong: rgba(208, 188, 255, 0.38);
+
+  --accent-primary: #a078ff;
+  --accent-primary-hover: #b290ff;
+  --accent-primary-ink: #ffffff;
+  --accent-gradient: linear-gradient(135deg, #8b5cf6 0%, #a855f7 52%, #ec4899 100%);
+  --accent-soft: rgba(160, 120, 255, 0.14);
+  --accent-text: #d0bcff;
+  --accent-secondary: #ec4899;
+  --accent-tertiary: #60a5fa;
+  --accent-success: #34d399;
+  --accent-success-bg: rgba(16, 185, 129, 0.14);
+  --accent-warning: #fbbf24;
+  --accent-warning-bg: rgba(245, 158, 11, 0.14);
+
+  --danger: #ffb4ab;
+  --danger-bg: rgba(147, 0, 10, 0.38);
+  --danger-border: rgba(255, 180, 171, 0.38);
+
+  --grid-line: rgba(255, 255, 255, 0.025);
+  --halo-1: rgba(139, 92, 246, 0.16);
+  --halo-2: rgba(236, 72, 153, 0.11);
+  --halo-3: rgba(59, 130, 246, 0.1);
+
+  --shadow-card: inset 0 1px 0 0 rgba(255, 255, 255, 0.06), 0 20px 40px -15px rgba(0, 0, 0, 0.55);
+  --shadow-card-hover: inset 0 1px 0 0 rgba(208, 188, 255, 0.16), 0 24px 48px -15px rgba(0, 0, 0, 0.7), 0 0 28px -10px rgba(139, 92, 246, 0.25);
+  --shadow-primary: 0 0 28px -4px rgba(139, 92, 246, 0.48), 0 0 12px -2px rgba(236, 72, 153, 0.28);
+  --shadow-modal: 0 32px 96px -12px rgba(0, 0, 0, 0.85), 0 0 40px -8px rgba(139, 92, 246, 0.22);
+
+  --font-display: 'Space Grotesk', system-ui, -apple-system, sans-serif;
+  --font-body: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+  --display-italic: normal;
+
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-xl: 18px;
+  --radius-full: 9999px;
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+}
+
+:root[data-theme='light'] {
+  color-scheme: light;
+  --bg-canvas: #f6f4ef;
+  --bg-canvas-lowest: #ffffff;
+  --bg-surface: #ffffff;
+  --bg-surface-low: #efece4;
+  --bg-surface-high: #e6e2d8;
+  --bg-surface-elevated: rgba(246, 244, 239, 0.92);
+  --bg-card: #ffffff;
+  --bg-card-hover: #ffffff;
+  --bg-contrast: #141413;
+  --ink-contrast: #f6f4ef;
+  --ink-contrast-muted: #c9c4b8;
+
+  --ink-primary: #141413;
+  --ink-secondary: #3f3d38;
+  --ink-muted: #5c5a55;
+
+  --border-subtle: #ddd8ce;
+  --border-card: #ddd8ce;
+  --border-strong: #141413;
+
+  --accent-primary: #d9482b;
+  --accent-primary-hover: #b8381e;
+  --accent-primary-ink: #ffffff;
+  --accent-gradient: linear-gradient(135deg, #d9482b 0%, #ae290f 100%);
+  --accent-soft: rgba(217, 72, 43, 0.1);
+  --accent-text: #ae290f;
+  --accent-secondary: #1e3f35;
+  --accent-tertiary: #00628d;
+  --accent-success: #1e3f35;
+  --accent-success-bg: #d9ede5;
+  --accent-warning: #8f4f07;
+  --accent-warning-bg: #faebd4;
+
+  --danger: #ba1a1a;
+  --danger-bg: #ffdad6;
+  --danger-border: rgba(186, 26, 26, 0.35);
+
+  --grid-line: rgba(20, 20, 19, 0.03);
+  --halo-1: rgba(217, 72, 43, 0.05);
+  --halo-2: rgba(30, 63, 53, 0.05);
+  --halo-3: transparent;
+
+  --shadow-card: 0 1px 3px rgba(20, 20, 19, 0.04);
+  --shadow-card-hover: 0 14px 30px -12px rgba(20, 20, 19, 0.1);
+  --shadow-primary: 0 10px 24px -10px rgba(217, 72, 43, 0.42);
+  --shadow-modal: 0 24px 64px -16px rgba(20, 20, 19, 0.18);
+
+  --font-display: 'Playfair Display', Georgia, serif;
+  --font-body: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+  --display-italic: italic;
+
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 10px;
+  --radius-xl: 12px;
+  --radius-full: 9999px;
+}
+
+:root[data-density='compact'] {
+  --space-4: 12px;
+  --space-5: 16px;
+  --space-6: 18px;
+  --space-8: 24px;
+}
